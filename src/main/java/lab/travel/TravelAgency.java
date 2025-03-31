@@ -1,0 +1,64 @@
+package lab.travel;
+
+import java.time.LocalDateTime;
+import java.util.List;
+
+public class TravelAgency {
+
+	public static void main(String[] args) {
+		new TravelAgency().run();
+	}
+
+	public void run() {
+		List<Person> customers = generateCustomers();
+		printCustomers(customers);
+		List<Ticket> tickets = generateTickets();
+		printTickets(tickets);
+		testEquals();
+	}
+
+	/**
+	 * Vygenerujte seznam 10 osob pomocí metody generate
+	 *  
+	 * @return seznam 10 osob
+	 */
+	public List<Person> generateCustomers() {
+		//TODO:
+		return null;
+	}
+
+	/**
+	 * Vygenerujte seznam obsahující 5 lístků, 5 lodních lístků a 5 lístků do kina pomocí metody generate
+	 *  
+	 * @return seznam 15 lístků a jeho potomků
+	 */
+	public List<Ticket> generateTickets() {
+		//TODO:
+		return null;
+	}
+
+	public void printCustomers(List<Person> persons) {
+		for (Person person : persons) {
+			System.out.println(person);
+		}
+	}
+
+	public void printTickets(List<Ticket> tickets) {
+		for (Ticket ticket : tickets) {
+			System.out.println(ticket);
+		}
+	}
+
+	/**
+	 * Možno upravit pro testování
+	 */
+	public void testEquals() {
+		testEquals(new Ticket("a", 10, LocalDateTime.of(2025, 4, 1, 14, 15)),
+				new Ticket("a", 10, LocalDateTime.of(2025, 4, 1, 14, 15)));
+	}
+
+	private void testEquals(Ticket t1, Ticket t2) {
+		System.out.printf("Tickets:%n\t%s%n\t%s%n  are equal:%b%n", t1, t2, t1.equals(t2));
+	}
+
+}

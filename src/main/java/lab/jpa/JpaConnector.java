@@ -1,0 +1,83 @@
+package lab.jpa;
+
+import java.util.List;
+
+import jakarta.persistence.EntityManager;
+import jakarta.persistence.criteria.CriteriaQuery;
+
+/**
+ * Doplňte třídu aby fungovala a ukládala a načítala entitní třídy pomocí JPA z a do DB.
+ */
+public class JpaConnector {
+
+	private EntityManager em;
+
+	public JpaConnector() {
+		//TODO:
+	}
+
+	public List<Country> getAllCountries() {
+		//TODO:
+		return null;
+	}
+
+	public Country save(Country entity) {
+		//TODO:
+		return null;
+	}
+
+	public void delete(Country entity) {
+		//TODO:
+	}
+
+	public void stop() {
+		em.close();
+	}
+
+	public EntityManager getEntityManager() {
+		return em;
+	}
+
+	
+	public List<City> getAllCities() {
+		//TODO:
+		return null;
+	}
+
+	public City save(City entity) {
+		//TODO:
+		return null;
+	}
+
+	public List<Building> getAllBuildings() {
+		//TODO:
+		return null;
+	}
+
+	public Building save(Building entity) {
+		//TODO:
+		return null;
+	}
+	
+	
+	/**
+	 * Proveďte předané criteria query pro budovy (navazuje na následující 
+	 * metudu createCriteriaQueryForBuildingsWithFloorRange) 
+	 * 
+	 * @param query
+	 * @return seznam budov splňujících dotaz 
+	 */
+	public List<Building> executeCriteriaQuery(CriteriaQuery<Building> query){
+		//TODO:
+		return null;
+	}
+	
+	/**Vytvořte criteria query pro butovy, které najde budovy s počtem podlaží v daném rozmezí 
+	 * 
+	 * */
+	public CriteriaQuery<Building> createCriteriaQueryForBuildingsWithFloorRange(int minFloors, int maxFloors){
+		//TODO:
+		return null;
+	}
+
+}

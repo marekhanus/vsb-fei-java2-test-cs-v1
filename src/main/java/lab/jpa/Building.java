@@ -1,0 +1,33 @@
+package lab.jpa;
+
+import java.util.List;
+
+import lab.Tools;
+
+/**
+ * Vytvořte ze třídy platnou entitu (entitní třídu) za použití anotací a knihovny lombok
+ * Třída bude mít
+ * - konstruktor bez parametrů
+ * - gettry settry pro všechny instanční proměnné
+ * - metodu toString
+ * - nezapomeňte na ID
+ * - nezapomeňte na vazbu na město
+ */
+//TODO:
+public class Building {
+
+	private Long id;
+	private String name;
+	private double area;
+	private int floorsCount;
+	private City city;
+	
+	public static Building generate(List<City> cities) {
+		Building b = new Building();
+		b.name = Tools.randomBuilding();
+		b.area = Tools.RANDOM.nextDouble(500, 2000);
+		b.floorsCount = Tools.RANDOM.nextInt(1, 500);
+		b.city = Tools.randomElementFrom(cities);
+		return b;
+	}
+}
