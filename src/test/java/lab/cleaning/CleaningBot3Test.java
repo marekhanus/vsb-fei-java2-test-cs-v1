@@ -27,9 +27,9 @@ import cz.vsb.fei.kelvin.unittest.OutputContains;
 import cz.vsb.fei.kelvin.unittest.StructureHelper;
 import cz.vsb.fei.kelvin.unittest.TestAppender;
 
-class CleaningBotTest2 {
+class CleaningBot3Test {
 
-	StructureHelper helper = StructureHelper.getInstance(CleaningBotTest2.class);
+	StructureHelper helper = StructureHelper.getInstance(CleaningBot3Test.class);
 
 	@Test
 	void testInsertThrowsException() throws NoSuchMethodException {

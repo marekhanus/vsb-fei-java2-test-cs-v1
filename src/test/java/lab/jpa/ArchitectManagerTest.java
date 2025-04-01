@@ -145,7 +145,7 @@ class ArchitectManagerTest {
 		}
 
 		@Test
-		@Order(220)
+		@Order(230)
 		void jpaBuildingReadTest() {
 			List<Building> savedEntities = connector.getAllBuildings().stream().toList();
 			assertThat(savedEntities, Matchers.not(Matchers.hasSize(0)));
