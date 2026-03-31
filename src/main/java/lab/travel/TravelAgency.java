@@ -5,11 +5,17 @@ import java.util.List;
 
 public class TravelAgency {
 
-	public static void main(String[] args) {
+    /**
+     * Možno upravit pro testování
+     */
+    public static void main(String[] args) {
 		new TravelAgency().run();
 	}
 
-	public void run() {
+    /**
+     * Možno upravit pro testování
+     */
+    public void run() {
 		List<Person> customers = generateCustomers();
 		printCustomers(customers);
 		List<Ticket> tickets = generateTickets();
@@ -19,7 +25,7 @@ public class TravelAgency {
 
 	/**
 	 * Vygenerujte seznam 10 osob pomocí metody generate
-	 *  
+	 *
 	 * @return seznam 10 osob
 	 */
 	public List<Person> generateCustomers() {
@@ -29,7 +35,7 @@ public class TravelAgency {
 
 	/**
 	 * Vygenerujte seznam obsahující 5 lístků, 5 lodních lístků a 5 lístků do kina pomocí metody generate
-	 *  
+	 *
 	 * @return seznam 15 lístků a jeho potomků
 	 */
 	public List<Ticket> generateTickets() {

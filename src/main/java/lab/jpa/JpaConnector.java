@@ -72,7 +72,7 @@ public class JpaConnector {
 		return null;
 	}
 	
-	/**Vytvořte criteria query pro butovy, které najde budovy s počtem podlaží v daném rozmezí 
+	/**Vytvořte criteria query pro budovy, které najde budovy s počtem podlaží v daném rozmezí
 	 * 
 	 * */
 	public CriteriaQuery<Building> createCriteriaQueryForBuildingsWithFloorRange(int minFloors, int maxFloors){

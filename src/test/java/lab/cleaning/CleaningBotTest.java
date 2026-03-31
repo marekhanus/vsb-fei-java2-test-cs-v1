@@ -1,18 +1,14 @@
 package lab.cleaning;
 
-import static org.hamcrest.MatcherAssert.assertThat;
-import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertTrue;
-
+import cz.vsb.fei.kelvin.unittest.StructureHelper;
+import cz.vsb.fei.kelvin.unittest.TestAppender;
 import java.lang.reflect.Method;
 import java.util.Collections;
 import java.util.LinkedList;
 import java.util.List;
 import java.util.Map;
-import java.util.regex.Pattern;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
-
 import org.apache.logging.log4j.Level;
 import org.apache.logging.log4j.core.LogEvent;
 import org.apache.logging.log4j.core.Logger;
@@ -20,25 +16,24 @@ import org.apache.logging.log4j.core.LoggerContext;
 import org.apache.logging.log4j.core.config.Configurator;
 import org.hamcrest.Matchers;
 import org.junit.jupiter.api.Assertions;
-import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.RepeatedTest;
 
-import cz.vsb.fei.kelvin.unittest.LogContains;
-import cz.vsb.fei.kelvin.unittest.OutputContains;
-import cz.vsb.fei.kelvin.unittest.StructureHelper;
-import cz.vsb.fei.kelvin.unittest.TestAppender;
+import static org.hamcrest.MatcherAssert.assertThat;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class CleaningBotTest {
 
 	StructureHelper helper = StructureHelper.getInstance(CleaningBotTest.class);
 
-	@Test
+    @RepeatedTest(value = 3, name = "Increasing the weight of the test {currentRepetition}/{totalRepetitions}")
 	void testInsertThrowsException() throws NoSuchMethodException {
 		Method insert = helper.getMethod(Shelf.class, "insert", void.class);
 		List<String> exceptionNames = List.of(insert.getExceptionTypes()).stream().map(Class::getSimpleName).toList();
 		assertThat(exceptionNames, Matchers.containsInRelativeOrder(NotEnoughtSpaceException.class.getSimpleName()));
 	}
 
-	@Test
+    @RepeatedTest(value = 3, name = "Increasing the weight of the test {currentRepetition}/{totalRepetitions}")
 	void testInsertThrowException() {
 		Shelf shelf = new Shelf(2);
 		try {
@@ -50,7 +45,7 @@ class CleaningBotTest {
 		}
 	}
 
-	@Test
+    @RepeatedTest(value = 3, name = "Increasing the weight of the test {currentRepetition}/{totalRepetitions}")
 	void testInsert() throws Exception {
 		Shelf shelf = new Shelf(20);
 		Box b1 = new Box(0, 0, 2, 2);
@@ -59,12 +54,12 @@ class CleaningBotTest {
 		assertTrue(2 == b2.getX() && 0 == b2.getY(), "Box should have position [2,0]");
 	}
 
-	@Test
+    @RepeatedTest(value = 3, name = "Increasing the weight of the test {currentRepetition}/{totalRepetitions}")
 	void testGenerateMess() {
 		assertThat(new CleaningBot().generateMess(), Matchers.hasSize(10));
 	}
 
-	@Test
+    @RepeatedTest(value = 3, name = "Increasing the weight of the test {currentRepetition}/{totalRepetitions}")
 	void testCleanLogAll() {
 		Configurator.setRootLevel(Level.INFO);
 		final TestAppender appender = new TestAppender("unittest", null, null, false, null);
@@ -102,9 +97,20 @@ class CleaningBotTest {
 
 	}
 
-	@Test
+    @RepeatedTest(value = 3, name = "Increasing the weight of the test {currentRepetition}/{totalRepetitions}")
 	void testCleanLogComputeMessageOnlyIfReallyPrintedException() {
+        Configurator.setRootLevel(Level.TRACE);
+        Assertions.assertThrows(UnsupportedOperationException.class, () -> {
+            new CleaningBot().clean(new Shelf(2), List.of(new Box(0, 0, 30, 1) {
+                @Override
+                public String toString() {
+                    throw new UnsupportedOperationException("toString is call on Box even log is not printed.");
+                }
+            }));
+        });
+
 		Configurator.setRootLevel(Level.OFF);
+
 		new CleaningBot().clean(new Shelf(2), List.of(new Box(0, 0, 30, 1) {
 			@Override
 			public String toString() {
