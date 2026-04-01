@@ -38,6 +38,7 @@ class CleaningBotTest {
         "Box.java,@AllArgsConstructor",
         "Box.java,@Getter",
         "Box.java,@Setter",
+        "NotEnoughSpaceException.java,@Getter",
     })
     // @formatter:on
     void anotaceTest(String file, String annotation) throws URISyntaxException {
