@@ -24,6 +24,7 @@ public class JpaConnector {
      * Vytvořte entity manager a uložte ho do instanční proměnné em.
      */
 	public JpaConnector() {
+        em = null;
 		//TODO:
 	}
 
