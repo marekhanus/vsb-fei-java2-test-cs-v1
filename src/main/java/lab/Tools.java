@@ -61,7 +61,7 @@ public class Tools {
 			"Germany", "Italy", "Spain", "Turkey", "Poland", "Netherlands", "Belgium", "Norway", "Denmark", "Portugal",
 			"Greece", "Czech Republic", "Hungary", "Slovakia", "Romania", "Bulgaria", "Estonia", "Latvia", "Lithuania",
 			"Slovenia", "Croatia", "Albania", "Montenegro", "North Macedonia");
-	
+
 	public static final List<String> POST_NUMBER = List.of("10000", "11000", "12000", "13000", "14000", "15000",
 			"16000", "17000", "18000", "19000", "20000", "21000", "22000", "23000", "24000", "25000", "26000", "27000",
 			"28000", "29000", "30000", "31000", "32000", "33000", "34000", "35000", "36000", "37000", "38000", "39000");

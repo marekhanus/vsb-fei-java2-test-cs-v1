@@ -47,7 +47,7 @@ public class Box {
 	public void setHeight(int height) {
 		this.height = height;
 	}
-	
+
 	public void moveToX(int x) {
 		setX(x);
 		setY(0);
@@ -57,12 +57,12 @@ public class Box {
 	public String toString() {
 		return "Box [x=" + x + ", y=" + y + ", width=" + width + ", height=" + height + "]";
 	}
-	
+
 	public static Box generate() {
 		return new Box(Tools.RANDOM.nextInt(20),
 				Tools.RANDOM.nextInt(20),
 				Tools.RANDOM.nextInt(5),
 				Tools.RANDOM.nextInt(5));
 	}
-	
+
 }
