@@ -2,6 +2,10 @@ package lab.cleaning;
 
 import lab.Tools;
 
+/**
+ * Třídu zjednodušte za použití anotací z knihovny Lombok.
+ */
+//TODO:
 public class Box {
 
 	private int x;
