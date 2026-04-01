@@ -8,7 +8,7 @@
 * Lombok
 * java record
 * enum, switch, pattern mathing
-* Functionla Interfaces
+* Functional Interfaces
 * JPA entity a JPA entity s vazbami
 * CriteriaQuery
 
@@ -21,7 +21,7 @@
 
 Použijte projekt <https://gitlab.vsb.cz/jez04-vyuka/java2/labs/java2lab07testv1.git>
 
-### Zadání je rozdsěleno do tří bloků:
+### Zadání je rozděleno do tří bloků:
 
 - cleaning
 - jpa

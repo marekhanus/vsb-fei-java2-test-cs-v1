@@ -12,18 +12,18 @@ import java.lang.String;
 import java.io.Serial;
 
 /**
- * Udělejete ze třídy platnou vyjímk.
+ * Udělejte ze třídy platnou vyjímku.
  */
 //TODO:
-public class NotEnoughtSpaceException {
+public class NotEnoughSpaceException {
 
 	@Serial
 	private static final long serialVersionUID = -9174136778620509979L;
 
 	private final Box box;
 
-	public NotEnoughtSpaceException(Box box) {
-		//TODO: zavolejte předka se zprávou "No enought space for all boxes."
+	public NotEnoughSpaceException(Box box) {
+		//TODO: zavolejte předka se zprávou "Not enough space for all boxes."
 		this.box = box;
 	}
 

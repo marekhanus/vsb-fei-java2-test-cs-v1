@@ -12,10 +12,10 @@ import java.lang.String;
 import lab.Tools;
 
 /**
- * Vytvořte ze třídy platnou entitu (entitní třídu) za použití anotací a knihovny lombok
+ * Vytvořte ze třídy platnou entitu (entitní třídu) za použití anotací a knihovny Lombok
  * Třída bude mít
  * - konstruktor bez parametrů
- * - gettry settry pro všechny instanční proměnné
+ * - gettry settery pro všechny instanční proměnné
  * - metodu toString
  * - nezapomeňte na ID
  */

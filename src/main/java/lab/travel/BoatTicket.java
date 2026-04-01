@@ -13,11 +13,11 @@ import java.time.LocalDateTime;
 import lab.Tools;
 
 /**
- * Třídu pomocí knihovny lombok rozšiřte o:
- * - gettry a settry pro všechny instanční proměnné
- * - výpis pomocí metody to string, které správhně fungují s dědičností
- * - metodu hashcode, která správhně funguje s dědičností
- * - metodu equals, která správhně funguje s dědičností
+ * Třídu pomocí knihovny Lombok rozšiřte o:
+ * - gettry a settery pro všechny instanční proměnné
+ * - výpis pomocí metody to string, které správně fungují s dědičností
+ * - metodu hashcode, která správně funguje s dědičností
+ * - metodu equals, která správně funguje s dědičností
  */
 
 //TODO:

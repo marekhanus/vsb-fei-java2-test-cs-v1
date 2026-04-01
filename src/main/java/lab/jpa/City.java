@@ -13,10 +13,10 @@ import java.util.List;
 import lab.Tools;
 
 /**
- * Vytvořte ze třídy platnou entitu (entitní třídu) za použití anotací a knihovny lombok
+ * Vytvořte ze třídy platnou entitu (entitní třídu) za použití anotací a knihovny Lombok
  * Třída bude mít
  * - konstruktor bez parametrů
- * - gettry settry pro všechny instanční proměnné
+ * - gettry settery pro všechny instanční proměnné
  * - metodu toString
  * - zajistěte aby seznam budov nebyl součásti výpisu pomocí toString
  * - nezapomeňte na ID

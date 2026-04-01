@@ -14,8 +14,8 @@ import java.lang.String;
 import lab.Tools;
 
 /**
- * Třídu pomocí knihovny lombok rozšiřte o:
- * - gettry a settry pro všechny instanční proměnné
+ * Třídu pomocí knihovny Lombok rozšiřte o:
+ * - gettry a settery pro všechny instanční proměnné
  * - výpis pomocí metody to string
  * - metodu hashcode
  * - metodu equals

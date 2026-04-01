@@ -35,7 +35,7 @@ public class DatabaseControl {
         try (Reader reader = new FileReader(h2ServerProperties.toFile())){
             h2Properties.load(reader);
         } catch (IOException e) {
-            System.out.println("Cannot read h2 web consola properties file.");
+            System.out.println("Cannot read h2 web console properties file.");
             e.printStackTrace();
         }
         int index = getLastConnectionIndex(h2Properties);
@@ -47,7 +47,7 @@ public class DatabaseControl {
             try (Writer writer = new FileWriter(h2ServerProperties.toFile())){
                 h2Properties.store(writer, "H2 Server Properties");
             } catch (IOException e) {
-                System.out.println("Cannot write h2 web consola properties file.");
+                System.out.println("Cannot write h2 web console properties file.");
                 e.printStackTrace();
             }
         }
@@ -72,7 +72,7 @@ public class DatabaseControl {
     }
 
     public static void waitForKeyPress() {
-        System.out.println("Waitnig for Key press (ENTER)");
+        System.out.println("Waiting for Key press (ENTER)");
         try {
             System.in.read();
         } catch (IOException e) {

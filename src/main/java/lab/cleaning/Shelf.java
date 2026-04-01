@@ -22,16 +22,16 @@ public class Shelf {
 
 
 	/**
-	 * Vytvořte metodu, která poskládá krabice za sebe ve stejném pořadí v jakém přišli.
+	 * Vytvořte metodu, která poskládá krabice za sebe ve stejném pořadí v jakém přišly.
 	 *
 	 * Každá krabice bude mít nastavenou souřadnici y na nulu a x na konec předchozí krabice.
-	 * Můžete použít metodu moveToX
+	 * Můžete použít metodu moveToX.
 	 *
 	 * Pokud se krabice do poličky nevlezou, tedy souřadnice krabice plus její šířka (width)
-	 * je větší jak šířka (width) poličky. Vyhoďte vyjímku NotEnoughtSpaceException
+	 * je větší jak šířka (width) poličky. Vyhoďte vyjímku NotEnoughSpaceException.
 	 *
 	 * @param boxes
-	 * @throws NotEnoughtSpaceException
+	 * @throws NotEnoughSpaceException
 	 */
 	public void insert(List<Box> boxes) {
 		//TODO:

@@ -14,7 +14,7 @@ import jakarta.persistence.EntityManager;
 import jakarta.persistence.criteria.CriteriaQuery;
 
 /**
- * Doplňte třídu aby fungovala a ukládala a načítala entitní třídy pomocí JPA z a do DB.
+ * Doplňte třídu, aby fungovala a ukládala a načítala entitní třídy pomocí JPA z a do DB.
  */
 public class JpaConnector {
 
@@ -73,7 +73,7 @@ public class JpaConnector {
 
 	/**
 	 * Proveďte předané criteria query pro budovy (navazuje na následující
-	 * metudu createCriteriaQueryForBuildingsWithFloorRange)
+	 * metodu createCriteriaQueryForBuildingsWithFloorRange)
 	 *
 	 * @param query
 	 * @return seznam budov splňujících dotaz
@@ -85,7 +85,7 @@ public class JpaConnector {
 
 	/**Vytvořte criteria query pro budovy, které najde budovy s počtem podlaží v daném rozmezí
 	 *
-	 * */
+	 */
 	public CriteriaQuery<Building> createCriteriaQueryForBuildingsWithFloorRange(int minFloors, int maxFloors){
 		//TODO:
 		return null;

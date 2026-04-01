@@ -43,14 +43,14 @@ public class CleaningBot {
 	 * Zalogujte do správné úrovně informaci o tom, že se začalo uklízet
 	 * a kolik krabic se uklízí.
 	 *
-	 * Pokud dojde k vyjímce zalogujte vyjímku do sprvné úrovně.
-	 * Zajistěte aby se hláška vyjímky sestavil jen v případě,
+	 * Pokud dojde k vyjímce zalogujte vyjímku do správné úrovně.
+	 * Zajistěte, aby se hláška vyjímky sestavila jen v případě,
 	 * že se bude opravdu tisknout.
 	 *
-	 * @param shelf - poička do které se vkladají krabice
-	 * @param boxs - seznam krabic
+	 * @param shelf - polička, do které se vkladají krabice
+	 * @param boxes - seznam krabic
 	 */
-	public void clean(Shelf shelf, List<Box> boxs){
+	public void clean(Shelf shelf, List<Box> boxes){
 		//TODO:
 	}
 }

@@ -12,7 +12,7 @@ import java.lang.String;
 import lab.Tools;
 
 /**
- * Třídu pomocí knihovny lombok rozšiřte o:
+ * Třídu pomocí knihovny Lombok rozšiřte o:
  * - gettry pro všechny instanční proměnné
  * - setter jen pro heslo (password)
  * - výpis pomocí metody to string, který neobsahuje heslo (password)
@@ -20,7 +20,7 @@ import lab.Tools;
  * - metodu equals
  * - konstruktor se všemi parametry
  * - konstruktor bez parametrů
- * - možnost využití návrhového vzoru stavitel
+ * - možnost využití návrhového vzoru Builder
  */
 
 //TODO:
