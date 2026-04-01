@@ -3,12 +3,15 @@ package lab.cleaning;
 import cz.vsb.fei.kelvin.unittest.StructureHelper;
 import cz.vsb.fei.kelvin.unittest.TestAppender;
 import java.lang.reflect.Method;
+import java.net.URISyntaxException;
 import java.util.Collections;
 import java.util.LinkedList;
 import java.util.List;
 import java.util.Map;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
+
+import cz.vsb.fei.kelvin.unittest.TextFileContains;
 import org.apache.logging.log4j.Level;
 import org.apache.logging.log4j.core.LogEvent;
 import org.apache.logging.log4j.core.Logger;
@@ -17,6 +20,8 @@ import org.apache.logging.log4j.core.config.Configurator;
 import org.hamcrest.Matchers;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.RepeatedTest;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.CsvSource;
 
 import static org.hamcrest.MatcherAssert.assertThat;
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -25,6 +30,19 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 class CleaningBotTest {
 
 	StructureHelper helper = StructureHelper.getInstance(CleaningBotTest.class);
+
+    @ParameterizedTest
+    // @formatter:off
+    @CsvSource({
+        "Box.java,@ToString",
+        "Box.java,@AllArgsConstructor",
+        "Box.java,@Getter",
+        "Box.java,@Setter",
+    })
+    // @formatter:on
+    void anotaceTest(String file, String annotation) throws URISyntaxException {
+        assertThat(TextFileContains.getProjectRoot(getClass()), new TextFileContains(file, annotation));
+    }
 
     @RepeatedTest(value = 3, name = "Increasing the weight of the test {currentRepetition}/{totalRepetitions}")
 	void testInsertThrowsException() throws NoSuchMethodException {
