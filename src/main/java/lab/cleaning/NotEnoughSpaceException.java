@@ -12,6 +12,7 @@ import java.io.Serial;
 
 /**
  * Udělejte ze třídy platnou vyjímku.
+ * Třídu zjednodušte za použití anotací z knihovny Lombok.
  */
 //TODO:
 public class NotEnoughSpaceException {
